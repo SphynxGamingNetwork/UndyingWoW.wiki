@@ -9,6 +9,8 @@ After his parents death, he was taken in by the local orphonage, who didn't take
 He ran for miles, into The Peaceful Forest, where he found an abandoned home, where he stayed the night. He was woken up by a mysterious creature, so he thought. It was an older man, and the man reached out to him. The older man asked him what happened,  and Egorius told the old man his story. The old man asked him to come with him, leading him up to "The Rising Leaque" where he stayed, got fed and was put back on his feet.
     
 He joined “The Rising League”, a group of Masters located in the middle of a forest, withdrawn from the     battles that have been fought in The Blessed Kingdom. He trained with the greatest of Warriors, Paladins and even Mages.     Mastering The art of swords, the Light and the Arcane Magic, he would become one of the greatest, until one day… 
+
+Egorius was a fast learner and a great friend to the masters, intul he became too strong, and wanted more power, but the masters who taught him, taught him everything they knew, he knew that in the town another master was present, it was an master in the dark magic called a warlock.
     
 He felt betrayed by one of his Master’s, he was declining to teach him the arts of the Warlock, a powerful dark magic that took many lives. He was so angry that he killed the Master Warlock in his sleep, still enraged with anger he went by every Master, and brutally slaughtered them in the dark night.
     
