@@ -3,8 +3,12 @@ Story of Egorius
 He's harsh, angry and clever. But there's more than meets the eye, not surprising for somebody with his gruesome past.
 
 He was born in a high class family, with lots of love, but was left behind when his mother and father were taken away when he was only 15 years old. He then swore to himself that he would avenge his father’s and mother’s death.
+
+After his parents death, he was taken in by the local orphonage, who didn't take good care of their orphans, and Egorius realised that, when he saw the change he ran away from the orphonage he was held in for 2 years.
+
+He ran for miles, into The Peaceful Forest, where he found an abandoned home, where he stayed the night. He was woken up by a mysterious creature, so he thought. It was an older man, and the man reached out to him. The older man asked him what happened,  and Egorius told the old man his story. The old man asked him to come with him, leading him up to "The Rising Leaque" where he stayed, got fed and was put back on his feet.
     
-He stepped up and joined “The Rising League”, a group of Masters located in the middle of a forest, withdrawn from the     battles that have been fought in The Blessed Kingdom. He trained with the greatest of Warriors, Paladins and even Mages.     Mastering The art of swords, the Light and the Arcane Magic, he would become one of the greatest, until one day… 
+He joined “The Rising League”, a group of Masters located in the middle of a forest, withdrawn from the     battles that have been fought in The Blessed Kingdom. He trained with the greatest of Warriors, Paladins and even Mages.     Mastering The art of swords, the Light and the Arcane Magic, he would become one of the greatest, until one day… 
     
 He felt betrayed by one of his Master’s, he was declining to teach him the arts of the Warlock, a powerful dark magic that took many lives. He was so angry that he killed the Master Warlock in his sleep, still enraged with anger he went by every Master, and brutally slaughtered them in the dark night.
     
